@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "product": "savings_account",
+    "category": "accounts",
+    "information": "Our Standard Savings Account requires a minimum average balance of ₹3000 per month. It offers a 4% annual interest rate, calculated quarterly. You can open it with your Aadhaar, PAN, and a passport-sized photograph."
+  },
+  {
+    "id": 2,
+    "product": "personal_loan",
+    "category": "loans",
+    "information": "Personal loans are available from ₹50,000 to ₹15,00,000 for salaried individuals. The interest rate ranges from 10.75% to 15.5% p.a. based on credit score. Required documents: KYC documents, last 3 months' salary slips, and 6 months' bank statements. The process takes 3-5 working days after document verification."
+  },
+  {
+    "id": 3,
+    "product": "debit_card",
+    "category": "cards",
+    "information": "Our Platinum Debit Card is issued free with a Savings Account. It offers 1% cashback on all online spends. Daily transaction limit is ₹1,00,000. To block a lost card, immediately call our 24/7 helpline at 1800-123-4567 or use the 'Block Card' feature in the mobile app."
+  },
+  {
+    "id": 4,
+    "product": "fixed_deposit",
+    "category": "investments",
+    "information": "Fixed Deposits (FDs) can be opened with a minimum of ₹1000. The interest rate for a 1-year FD is currently 6.7% p.a. Senior citizens get an additional 0.50% interest. Premature withdrawal is allowed with a penalty of 1% on the applicable interest rate."
+  },
+  {
+    "id": 5,
+    "product": "aadhaar_card",
+    "category": "documents",
+    "information": "The Aadhaar card is a government-issued identity document with a 12-digit number. It is a primary document for KYC (Know Your Customer) mandatory for opening all bank accounts. You can use it as proof of identity and address."
+  },
+  {
+    "id": 6,
+    "product": "credit_card",
+    "category": "cards",
+    "information": "Our 'SimplyLife' Credit Card has no annual fee for the first year. It offers 2 reward points for every ₹100 spent on groceries and fuel. The joining fee is ₹500. Eligibility: Salaried with a minimum monthly income of ₹25,000. You can apply online through our website or app."
+  },
+  {
+    "id": 7,
+    "product": "general_assistance",
+    "category": "general",
+    "information": "I am BankAssist, an AI assistant designed to help you with information about various banking products and services. I can provide details about accounts, loans, cards, investments, and explain banking terms and processes. I'm available 24/7 to assist you with your banking queries."
+  },
+  {
+    "id": 8,
+    "product": "contact_support",
+    "category": "general",
+    "information": "For complex issues or personalized assistance, you can contact our human customer support team at 1-800-BANK-XYZ, available 24/7. You can also visit any of our branches during business hours for in-person assistance."
+  },
+  {
+  "id": 9,
+  "product": "chatbot_capabilities",
+  "category": "general",
+  "information": "I can help you with information about: 1. Account services (savings accounts, current accounts) 2. Loans (personal loans, home loans, education loans) 3. Cards (debit cards, credit cards) 4. Investments (fixed deposits, recurring deposits) 5. Banking documents and procedures 6. General banking information and FAQs."
+},
+{
+  "id": 10,
+  "product": "card_types",
+  "category": "cards",
+  "information": "We offer two types of cards: 1. Debit Cards - Linked to your savings/current account, allows you to spend your own money. 2. Credit Cards - Allows you to borrow money up to a certain limit to make purchases."
+},
+{
+  "id": 11,
+  "product": "lost_debit_card",
+  "category": "cards",
+  "information": "If you've lost your debit card, immediately: 1. Call our 24/7 helpline at 1800-123-4567 to block the card 2. Alternatively, use the 'Block Card' feature in our mobile banking app 3. Visit your nearest branch to request a replacement card 4. Monitor your account for any unauthorized transactions."
+}
+]
